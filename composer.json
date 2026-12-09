@@ -1,0 +1,19 @@
+{
+  "name": "nova/admin-php",
+  "description": "Nova Admin lightweight PHP administration panel with built-in CMS and analytics",
+  "type": "project",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "authors": [
+    {
+      "name": "Nova Admin Team"
+    }
+  ]
+}
